@@ -9,5 +9,12 @@ void bubble_sort(int a[], int n)
             }
         }
     }
-}// First change
-// Second change
+}
+
+
+int main(void)
+{
+    int a[] = {2, 0};
+    bubble_sort(a, sizeof(a) / sizeof(a[0]));
+    return 0;
+}
